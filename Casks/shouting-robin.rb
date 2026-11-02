@@ -1,6 +1,6 @@
 cask "shouting-robin" do
-  version "0.2.3"
-  sha256 "b764c54c5bf9fe965cc02a6276d9d689ebd87bdb8d5c792644b4308fd2e68590"
+  version "0.2.4"
+  sha256 "1f4c6a97c964926de75764fe6055a6939ca0c475a6ba50fdee0857083678e215"
 
   url "https://github.com/zanmato/shouting-robin/releases/download/v#{version}/shoutingrobin-macos-arm64.tar.gz"
   name "Shouting Robin"
