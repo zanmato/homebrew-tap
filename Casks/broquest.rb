@@ -1,6 +1,6 @@
 cask "broquest" do
-  version "0.1.14"
-  sha256 "5a3e0c9dbc91255525dbccdf206a5ae44aeda5c5e766eddaf92e7d42ef732351"
+  version "0.1.15"
+  sha256 "96ed3b12ebaf6b7899dea512dccc115831e8f8e4da009b49e7a35400ce0bba2b"
 
   url "https://github.com/zanmato/broquest/releases/download/v#{version}/broquest-macos-arm64.tar.gz"
   name "Broquest"
