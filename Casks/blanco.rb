@@ -1,6 +1,6 @@
 cask "blanco" do
-  version "0.1.6"
-  sha256 "81734ac55113e3482d480acd42401543c2714bed010b85a2f647eb1681fb7edd"
+  version "0.1.7"
+  sha256 "cd727de9c78ec5e48bdc6bc6df1111f89185870e6a7c5fba7633742b555741df"
 
   url "https://github.com/zanmato/blanco/releases/download/v#{version}/blanco-macos-arm64.tar.gz"
   name "Blanco"
